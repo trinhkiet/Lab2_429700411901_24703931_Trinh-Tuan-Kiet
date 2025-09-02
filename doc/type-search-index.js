@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"iuh.fit.se","l":"Course"},{"p":"iuh.fit.se","l":"CourseList"},{"p":"iuh.fit.se","l":"Rectangle"},{"p":"iuh.fit.se","l":"TestCourse"},{"p":"iuh.fit.se","l":"TestRectangle"}];updateSearchResults();
